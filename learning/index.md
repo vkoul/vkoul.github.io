@@ -1,6 +1,6 @@
 ---
 layout: page
-title: Learning
+title: Learning 🧠
 kicker: Resources and practice
 permalink: /learning/
 ---

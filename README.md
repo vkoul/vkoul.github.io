@@ -2,7 +2,7 @@
 
 Editorial-style personal website built with Jekyll and published on GitHub Pages.
 
-The home page is a text-first introduction to Vikesh’s interests in economics, data science, and machine learning. The primary navigation leads to Blogs, Books, and Learning. Books shows reading notes; Learning links to curated resources and projects.
+The home page is a text-first introduction to Vikesh’s interests in economics, data science, and machine learning. The primary navigation leads to Blogs, Books, and Learning. Blogs and Books are marked as coming soon; Learning links to curated resources and projects.
 
 ## Publish
 

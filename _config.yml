@@ -32,11 +32,11 @@ plugins:
   - jekyll-feed
 
 nav:
-  - title: Blogs
+  - title: Blogs ✍️
     url: /blog/
-  - title: Books
+  - title: Books 📚
     url: /books/
-  - title: Learning
+  - title: Learning 🧠
     url: /learning/
   - title: Now
     url: /#now
