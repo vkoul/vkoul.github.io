@@ -32,8 +32,12 @@ plugins:
   - jekyll-feed
 
 nav:
-  - title: Blog
+  - title: Blogs
     url: /blog/
+  - title: Books
+    url: /books/
+  - title: Learning
+    url: /learning/
   - title: Now
     url: /#now
   - title: About

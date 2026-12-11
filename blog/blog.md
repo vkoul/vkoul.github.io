@@ -1,12 +1,12 @@
 ---
 layout: page
-title: "Writing"
+title: "Blogs"
 permalink: /blog/
 ---
 
 Notes on economics, data science, and the ideas that connect them.
 
-{% assign writings = site.posts | concat: site.summaries | sort: 'date' | reverse %}
+{% assign writings = site.posts | sort: 'date' | reverse %}
 {% for item in writings %}
 <article class="post-card">
   <div class="post-meta">{{ item.date | date: "%d %b %Y" }}{% if item.categories %} · {{ item.categories | join: ", " }}{% endif %}</div>
@@ -15,5 +15,5 @@ Notes on economics, data science, and the ideas that connect them.
   <a class="read-link" href="{{ item.url | relative_url }}">Read the note <span aria-hidden="true">↗</span></a>
 </article>
 {% else %}
-<p>New writing will appear here as it takes shape.</p>
+<p>New writing will appear here as I publish it. In the meantime, you can browse my <a href="{{ '/books/' | relative_url }}">reading notes</a> or explore <a href="{{ '/learning/' | relative_url }}">learning resources</a>.</p>
 {% endfor %}
