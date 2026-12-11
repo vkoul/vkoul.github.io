@@ -1,26 +1,29 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>{{ page.title }}</title>
-    <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f5ef">
+  <meta name="description" content="{{ site.description | escape }}">
+  <title>{{ page.title | default: site.title | escape }} — {{ site.title | escape }}</title>
+  <link rel="alternate" type="application/rss+xml" title="{{ site.title | escape }} RSS" href="{{ '/feed.xml' | relative_url }}">
+  <link rel="stylesheet" href="{{ '/styles.css' | relative_url }}">
+  <script src="{{ '/script.js' | relative_url }}" defer></script>
 </head>
 <body>
-    <nav>
-        <div class="brand">
-            <a href="{{ '/' | relative_url }}">Vikesh Koul</a>
-        </div>
-        <div class="nav-links">
-            <a href="{{ '/' | relative_url }}">Home</a>
-            <a href="{{ '/blog/' | relative_url }}">Blog</a>
-            <a href="{{ '/bookshelf/' | relative_url }}">Bookshelf</a>
-            <a href="{{ '/about/' | relative_url }}">About</a>
-        </div>
+  <a class="skip-link" href="#main">Skip to the words</a>
+  <header class="site-header shell">
+    <a class="wordmark" href="{{ '/' | relative_url }}" aria-label="Vikesh Koul, home"><span class="mark">VK</span><span>Vikesh Koul</span></a>
+    <nav class="primary-nav" aria-label="Main navigation">
+      <a href="{{ '/' | relative_url }}#writing">Writing</a><a href="{{ '/' | relative_url }}#about">About</a><a href="{{ '/' | relative_url }}#now">Now</a><a href="{{ '/' | relative_url }}#connect">Connect</a>
     </nav>
-
-    <div class="container">
-        {{ content }}
-    </div>
+    <button class="theme-toggle" type="button" aria-label="Switch to dark mode" title="Toggle color theme"><span aria-hidden="true">◐</span></button>
+  </header>
+  <main id="main" class="subpage shell" tabindex="-1">{{ content }}</main>
+  <footer class="site-footer shell">
+    <div><a class="wordmark" href="{{ '/' | relative_url }}"><span class="mark">VK</span><span>Vikesh Koul</span></a><p class="footer-signoff">Economics · Data Science · Machine Learning</p></div>
+    <div class="footer-links"><a href="https://github.com/vkoul">GitHub</a><a href="https://www.linkedin.com/in/vikeshkoul">LinkedIn</a><a href="{{ '/feed.xml' | relative_url }}">RSS</a></div>
+    <p class="copyright">© <span id="year">2026</span> Vikesh Koul <span class="footer-dot">·</span> Amsterdam</p>
+  </footer>
 </body>
 </html>
